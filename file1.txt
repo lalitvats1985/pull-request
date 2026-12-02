@@ -1,1 +1,2 @@
 This is the file1 created from feature1 branch
+This is the file1 made some changes from feature1 branch
