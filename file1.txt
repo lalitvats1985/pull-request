@@ -1,4 +1,3 @@
 This is the file1 created from feature1 branch
 This is the file1 made some changes from feature1 branch
-Thi is the file1 made some more changes from feature1 branch
 This is the file1 made some more changes from feature1 branch
